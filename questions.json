@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Choose the action verb in this sentence:<br> Emma danced gracefully at the party.",
+    "options": ["Emma", "danced", "gracefully"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "What is the action verb in this sentence?<br> The bird flew across the sky.",
+    "options": ["bird", "flew", "sky"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "Identify the action verb in this sentence:<br> The children collected seashells at the beach.",
+    "options": ["children", "beach", "collected"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Identify the action verb in this sentence:<br> Sara wrote a letter to her friend.",
+    "options": ["Sara", "letter", "wrote"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Which sentence contains an action verb?",
+    "options": ["The cake is delicious.", "The boy kicked the ball.", "The tree is tall."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "What is the action verb in this sentence?<br> The scientist discovered a new species of plant.",
+    "options": ["scientist", "discovered", "species"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "Identify the action verb in this sentence:<br> We jumped over the puddle.",
+    "options": ["jumped", "puddle", "over"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Which word is an action verb?",
+    "options": ["hop", "tall", "big"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Identify the action verb in this sentence:<br> Tom scribbled his notes in a hurry.",
+    "options": ["scribbled", "notes", "hurry"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "What is the action verb in this sentence?<br> She designed a new dress for the party.",
+    "options": ["she", "designed", "dress"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11.",
+    "question": "Which word is an action verb in this sentence?<br> The children gathered around the teacher.",
+    "options": ["children", "gathered", "teacher"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12.",
+    "question": "Which sentence contains an action verb?",
+    "options": ["The flowers are colourful.", "The chair is wooden.", "The birds chirped in the morning."],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q13.",
+    "question": "Identify the action verb in this sentence:<br> The chef prepared a delicious meal.",
+    "options": ["prepared", "chef", "meal"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14.",
+    "question": "Which word is an action verb?",
+    "options": ["whisper", "quiet", "gentle"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "What is the action verb in this sentence?<br> The student solved the math problem.",
+    "options": ["student", "solved", "math"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "Which action verb completes the sentence?<br> The firefighter ______ the fire quickly.",
+    "options": ["fought", "bright", "danger"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "Choose the correct action verb to complete the sentence:<br> The horse ______ across the field.",
+    "options": ["big", "grass", "galloped"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "Choose the correct action verb:<br> We ______ in the swimming pool.",
+    "options": ["cold", "swam", "water"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "Choose the correct action verb to complete the sentence:<br> My dad ______ the car every Sunday.",
+    "options": ["washes", "blue", "car"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "Which action verb completes the sentence? <br>The children ______ in the playground.",
+    "options": ["played", "strong", "happy"],
+    "correct": 0
+  }
+]
